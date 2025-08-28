@@ -1,0 +1,4 @@
+[container.image]
+repository="usman16/usmanmasthan" # Docker hub repository name.
+name="greeter" # container name
+tag="latest"
